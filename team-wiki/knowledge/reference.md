@@ -49,35 +49,25 @@ the name in Outlook / Teams. Team names match `## Teams`.
 These rows were added 2026-10-12 from the Microsoft 365 company directory (job title: Industrial
 Designer), not yet confirmed by the human. Found as Pro2 assignees on ID tickets (e.g. PRO2-40, PRO2-308, PRO2-400).
 
-| Jira name                  | Microsoft Teams name | Email                          | Team              |
-| -------------------------- | -------------------- | ------------------------------ | ----------------- |
-| Bui Minh Tuan (Steve .Bui) | Tuan Minh Bui        | tuan.minh.bui@zenatech.com     | Industrial_Design |
-| Khanh Duong                | Khanh Duong          | Khanh.Duong@zenatech.com       | Industrial_Design |
-| Phan Thi Anh Nhut          | Phan Thi Anh Nhut    | Phan.Thi.Anh.Nhut@zenatech.com | Industrial_Design |
+| Jira name                  | Microsoft Teams name | Email                          | Team                  |
+| -------------------------- | -------------------- | ------------------------------ | --------------------- |
+| Bui Minh Tuan (Steve .Bui) | Tuan Minh Bui        | tuan.minh.bui@zenatech.com     | Industrial_Design     |
+| Khanh Duong                | Khanh Duong          | Khanh.Duong@zenatech.com       | Industrial_Design     |
+| Phan Thi Anh Nhut          | Phan Thi Anh Nhut    | Phan.Thi.Anh.Nhut@zenatech.com | Industrial_Design     |
 | Huynh Minh Tuan            | Huynh Minh Tuan      | Huynh.Minh.Tuan@zenatech.com   | Electronic_Electrical |
 | CaoTienDat                 | Cao Tien Dat         | Cao.Tien.Dat@zenatech.com      | Electronic_Electrical |
 
 Huynh Minh Tuan (directory: Electronics Engineer) is on HS-581 and owns BC-38. CaoTienDat (directory: Electrical
 Engineer) reported BC-42 to BC-49; the Jira-to-directory name match is inferred. Team for both inferred from job title.
 
-#### Added 2026-10-14 — not yet confirmed
-
-Found in Jira; not found in the Microsoft 365 company directory (searched 2026-10-14). Email and team unknown.
-
-| Jira name  | Microsoft Teams name | Email   | Team    |
-| ---------- | -------------------- | ------- | ------- |
-| Thang Pham | not found            | unknown | unknown |
-
-Thang Pham is the reporter of HS-47.
-
 #### Added 2026-10-19 — not yet confirmed
 
 Named in `raw/threads/` and `raw/transcripts/`, not in Jira. Email from the Microsoft 365 company
 directory (found by the Headset helper, 2026-10-19).
 
-| Jira name   | Microsoft Teams name | Email               | Team / role                       |
-| ----------- | -------------------- | ------------------- | --------------------------------- |
-| not in Jira | Sajjad Asif          | sajjad@zenatech.com | CTO; approves purchase requests   |
+| Jira name   | Microsoft Teams name | Email               | Team / role                     |
+| ----------- | -------------------- | ------------------- | ------------------------------- |
+| not in Jira | Sajjad Asif          | sajjad@zenatech.com | CTO; approves purchase requests |
 
 ---
 
@@ -176,14 +166,14 @@ Supplier delivery: the human gave "1 week"; 5 working days is used here.
 Non-working days used for lead-time maths. To confirm with HR each year. Rows without an ISO date
 are not used until a date is filled in.
 
-| Date(s)                               | Holiday                  | Applies to                      |
-| ------------------------------------- | ------------------------ | ------------------------------- |
-| 2027-01-01                            | New Year's Day           | Vietnam team                    |
+| Date(s)                                | Holiday                  | Applies to                      |
+| -------------------------------------- | ------------------------ | ------------------------------- |
+| 2027-01-01                             | New Year's Day           | Vietnam team                    |
 | 2027-02-04 → 2027-02-12 (assumed; TBC) | Lunar New Year (Tết)     | Vietnam team, suppliers in Asia |
-| TBC                                   | Hung Kings Commemoration | Vietnam team                    |
-| 2027-04-30                            | Reunification Day        | Vietnam team                    |
-| 2027-05-01                            | Labour Day               | Vietnam team                    |
-| 2027-09-02 (+1 day TBC)               | National Day             | Vietnam team                    |
+| TBC                                    | Hung Kings Commemoration | Vietnam team                    |
+| 2027-04-30                             | Reunification Day        | Vietnam team                    |
+| 2027-05-01                             | Labour Day               | Vietnam team                    |
+| 2027-09-02 (+1 day TBC)                | National Day             | Vietnam team                    |
 
 Tết falls on the shared 2027-02-08 gate. The 2027-02-04 → 2027-02-12 range is an assumption until
 the official dates are set.
